@@ -1,6 +1,8 @@
 # Project context
 
-Before working in this repo, read `docs/CONTEXT.md` first. It is the product context for this project — an AI SaaS factory — covering the stack, hosting, milestones, competitor research, and MVP plan. Every agent should read it before making changes.
+This repo builds **sprat** (`apps/cli`): an open-source terminal agent on the Claude Agent SDK that adds auth, payments and a database to a developer's own Next.js app. It runs on the user's own Claude Code login and loads only the provider plugins, MCP servers and skills it lists. Read `apps/cli/README.md` before changing sprat.
+
+`apps/web`, `apps/api` and `apps/worker` are left over from an earlier hosted-platform idea that was dropped. Change them only when asked.
 
 <!-- BEGIN:turborepo-agent-rules -->
 

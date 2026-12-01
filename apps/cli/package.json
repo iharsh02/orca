@@ -1,0 +1,29 @@
+{
+  "name": "sprat",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "sprat": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.tsx",
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "check-types": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@repo/typescript-config": "workspace:*",
+    "@types/node": "26.4.1",
+    "@types/react": "^19.3.1",
+    "tsx": "^4.23.15",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.332",
+    "ink": "^8.0.0",
+    "react": "19.3.1",
+    "zod": "^4.6.7"
+  }
+}
